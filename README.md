@@ -76,3 +76,17 @@ A few projects that best represent the problems and systems I like building.
 ---
 
 *B.Tech student in Artificial Intelligence & Machine Learning. Interested in building useful, reliable AI-powered products and software systems.*
+
+
+
+
+
+
+
+
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=boutsoniya&show_icons=true&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=boutsoniya&theme=tokyonight)
