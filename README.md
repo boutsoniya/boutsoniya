@@ -1,3 +1,10 @@
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=boutsoniya&show_icons=true&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=boutsoniya&theme=tokyonight)
+
+
 ## 📈 GitHub Activity & Language Analytics
 
 <p align="center">
@@ -10,8 +17,4 @@
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=boutsoniya&theme=2077&timeZone=Asia%2FKolkata" alt="Productive coding hours in India Standard Time" />
 </p>
 
-## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=boutsoniya&show_icons=true&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=boutsoniya&theme=tokyonight)
