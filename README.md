@@ -70,7 +70,7 @@ A few projects that best represent the problems and systems I like building.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=boutsoniya&show_icons=true&hide_title=true&hide_rank=true&theme=default&hide_border=true" alt="GitHub statistics" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=boutsoniya&show_icons=true&hide_title=true&hide_rank=true&theme=default&hide_border=true" alt="GitHub statistics" />
 </p>
 
 ---
@@ -83,7 +83,7 @@ A few projects that best represent the problems and systems I like building.
 
 
 
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=orange&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=boutsoniya&color=orange&style=flat-square)
 
 ## 📊 GitHub Stats
 
