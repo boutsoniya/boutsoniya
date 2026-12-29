@@ -1,4 +1,4 @@
-# Soniya Rajpurohit
+# Soniya
 
 **AI/ML-focused software builder | Intelligent systems, applied machine learning & product-minded engineering**
 
