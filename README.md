@@ -1,92 +1,70 @@
-# Soniya
+# Soniya Rajpurohit
 
-**AI/ML-focused software builder | Intelligent systems, applied machine learning & product-minded engineering**
+**AI/ML Engineer in progress | Applied Machine Learning · Agentic AI · AI Product Development**
 
-I build software that turns data and complex workflows into useful decisions. My current focus is applied AI/ML, LLM-powered systems, workflow automation, and the backend engineering needed to make them reliable.
+I’m a B.Tech student in Artificial Intelligence & Machine Learning interested in building intelligent systems that solve practical problems. I work across machine learning, reliable LLM applications, agentic workflows, data analysis and product-oriented engineering.
 
-I'm interested in the intersection of **AI engineering and product thinking**: understanding a real problem, designing the workflow, building the system, and evaluating whether it works.
-
----
+My approach is to understand the problem, build a testable solution, evaluate its limitations and communicate what the evidence actually shows.
 
 ## Focus areas
 
-| Area | What I'm working on |
+- **Applied machine learning:** classification, feature engineering, model evaluation and decision systems
+- **ML research:** signal processing, experimental design, reproducibility and explainability
+- **AI engineering:** Python APIs, retrieval-augmented generation, structured outputs and human-in-the-loop workflows
+- **Agentic systems:** tool orchestration, multi-step workflows, verification and evaluation
+- **AI product and analytics:** user problems, product metrics, prioritization, SQL and experimentation
+
+## Featured projects
+
+### Machine learning and research
+
+| Project | Focus |
 |---|---|
-| **Applied AI & ML** | Classification, predictive modelling, model evaluation, decision systems |
-| **LLM applications & RAG** | Evidence-grounded generation, retrieval, structured outputs, human review |
-| **Agentic workflows** | Tool orchestration, multi-step workflows, n8n automation, verification |
-| **Backend engineering** | Python, APIs, data persistence, testing, authentication |
-| **Data & product analytics** | SQL, data analysis, experimentation, metrics, decision support |
+| [Fraud Review Queue Optimizer](https://github.com/boutsoniya/Fraud-Review-Queue-Optimizer) | Imbalanced fraud classification and capacity-aware review policies using chronological evaluation, LightGBM and cost-sensitive analysis. |
+| [CortexLens](https://github.com/boutsoniya/CortexLens) | Research prototype for EEG-based motor imagery classification, comparing classical ML and deep learning with subject-aware evaluation and explainability. |
 
-## Selected projects
+### AI engineering and agentic systems
 
-A few projects that best represent the problems and systems I like building.
-
-### AI systems & machine learning
-
-| Project | What it demonstrates |
+| Project | Focus |
 |---|---|
-| **[TriagePilot AI](https://github.com/boutsoniya/TriagePilot-AI)** | AI-assisted support operations: ticket triage, knowledge retrieval, evidence-grounded drafts, policy checks, human approval, audit trails and evaluation. Python, FastAPI, SQLite, Streamlit, n8n, optional Gemini. |
-| **[Fraud Review Queue Optimizer](https://github.com/boutsoniya/Fraud-Review-Queue-Optimizer)** | Imbalanced fraud classification and capacity-aware review decisions using a chronological evaluation setup, LightGBM, threshold selection and cost-sensitive policy analysis. |
-| **[AgentOS](https://github.com/boutsoniya/AgentOS)** | Multi-agent research workflow with planning, evidence retrieval, analysis, critique, claim verification and citation-backed reports. FastAPI, Next.js, Python and RAG architecture. |
-| **[AirAware](https://github.com/boutsoniya/AirAware)** | AI-enabled air-quality decision-support concept combining predictive exposure insights, environmental data and personalized safety guidance. |
+| [TriagePilot-AI](https://github.com/boutsoniya/TriagePilot-AI) | AI-assisted support workflow with ticket triage, knowledge retrieval, evidence-grounded drafts, policy checks, human review and audit trails. |
+| [AgentOS](https://github.com/boutsoniya/AgentOS) | Multi-agent research workflow for planning, evidence retrieval, analysis, critique, claim verification and citation-backed reports. |
 
-### Data, product & decision intelligence
+### Product and analytics
 
-| Project | What it demonstrates |
+| Project | Focus |
 |---|---|
-| **[RetailPulse Analytics](https://github.com/boutsoniya/RetailPulse-Analytics)** | End-to-end analytics workflow: data quality, SQL, Python EDA, RFM segmentation, KPI validation and management-facing dashboard. |
-| **[SignalForge](https://github.com/boutsoniya/SignalForge)** | Product intelligence prototype that turns customer feedback into evidence-backed opportunities, transparent prioritization, roadmap decisions and experiment plans. |
+| [SignalForge](https://github.com/boutsoniya/SignalForge) | Product intelligence prototype that turns customer feedback into evidence-backed opportunities, transparent prioritization and experiment plans. |
+| [RetailPulse Analytics](https://github.com/boutsoniya/RetailPulse-Analytics) | Retail analytics workflow covering data quality, SQL, Python analysis, RFM segmentation and KPI validation. |
 
 ## Technical toolkit
 
-**Languages:** Python · SQL · JavaScript · TypeScript
+- **Languages:** Python, SQL, JavaScript, TypeScript
+- **ML and data:** scikit-learn, pandas, NumPy, LightGBM, PyTorch
+- **AI applications:** LLM APIs, RAG, retrieval evaluation, structured outputs
+- **Backend and apps:** FastAPI, Streamlit, REST APIs, Pydantic, SQLite, PostgreSQL
+- **Automation and infrastructure:** n8n, GitHub Actions, Docker, Render, Supabase
+- **Product and analytics:** experimentation, KPI design, prioritization and data storytelling
 
-**AI & data:** scikit-learn · pandas · NumPy · LightGBM · LLM APIs · RAG concepts · model evaluation
+*Technologies and implementation status vary by project; each repository documents its actual stack and current scope.*
 
-**Backend & application development:** FastAPI · Streamlit · REST APIs · Pydantic · SQLite · PostgreSQL
+## Engineering principles
 
-**Automation & infrastructure:** n8n · GitHub Actions · Docker · Render · Supabase · Git
+- Start with a clearly defined problem and evaluation criteria.
+- Prefer reproducible experiments and meaningful baselines.
+- Make AI outputs traceable to evidence where possible.
+- Keep human review for uncertain or consequential decisions.
+- Document assumptions, limitations and unfinished work honestly.
 
-**Product & analytics:** experimentation · KPI design · prioritization · data storytelling
+## Open source and learning
 
-*Toolkit reflects technologies used across projects and current learning; individual repositories document the exact implementation and project status.*
+I’m building experience through open-source contributions and practical work in ML, scientific Python, AI evaluation and agentic systems. I’m particularly interested in projects where careful experimentation and engineering quality matter.
 
-## How I approach building
+## Current interests
 
-- **Problem first:** define the user, workflow and decision the system should improve.
-- **Evidence over claims:** make outputs traceable and distinguish measured results from assumptions.
-- **Human oversight:** keep review and escalation paths for uncertain or consequential decisions.
-- **Engineering discipline:** document architecture, test core behavior and make projects reproducible.
-- **Measure usefulness:** define evaluation criteria instead of relying on a polished demo alone.
-
-## Currently exploring
-
-- Reliable LLM applications and retrieval evaluation
-- Agent orchestration, tool use and workflow automation
-- Applied machine learning for operational decision-making
-- AI product metrics, experimentation and product strategy
-
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=boutsoniya&show_icons=true&hide_title=true&hide_rank=true&theme=default&hide_border=true" alt="GitHub statistics" />
-</p>
+Applied ML · Scientific machine learning · Reliable LLM systems · Agent evaluation · AI product development
 
 ---
 
-*B.Tech student in Artificial Intelligence & Machine Learning. Interested in building useful, reliable AI-powered products and software systems.*
+**Open to:** AI/ML engineering internships, research opportunities, open-source collaboration and AI product internships.
 
-
-
-
-
-
-
-![Profile views](https://komarev.com/ghpvc/?username=boutsoniya&color=orange&style=flat-square)
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=boutsoniya&show_icons=true&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=boutsoniya&theme=tokyonight)
