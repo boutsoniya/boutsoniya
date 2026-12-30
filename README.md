@@ -1,78 +1,69 @@
-<div align="center">
-  <img src="assets/profile-banner.svg" alt="Soniya Rajpurohit — AI/ML portfolio" width="100%" />
-</div>
+# Soniya Rajpurohit
 
-<div align="center">
+**AI/ML Engineer in progress | Applied Machine Learning · Agentic AI · AI Product Development**
 
-**B.Tech · Artificial Intelligence & Machine Learning**
+I’m a B.Tech student in Artificial Intelligence & Machine Learning interested in building intelligent systems that solve practical problems. I work across machine learning, reliable LLM applications, agentic workflows, data analysis and product-oriented engineering.
 
-I build and evaluate intelligent systems across applied machine learning, AI research and product-oriented engineering. I care about reproducible experiments, useful product decisions and being precise about what the evidence does — and does not — show.
+My approach is to understand the problem, build a testable solution, evaluate its limitations and communicate what the evidence actually shows.
 
-[GitHub](https://github.com/boutsoniya) · [Repositories](https://github.com/boutsoniya?tab=repositories)
+## Focus areas
 
-</div>
+- **Applied machine learning:** classification, feature engineering, model evaluation and decision systems
+- **ML research:** signal processing, experimental design, reproducibility and explainability
+- **AI engineering:** Python APIs, retrieval-augmented generation, structured outputs and human-in-the-loop workflows
+- **Agentic systems:** tool orchestration, multi-step workflows, verification and evaluation
+- **AI product and analytics:** user problems, product metrics, prioritization, SQL and experimentation
 
----
+## Featured projects
 
-## Selected work
+### Machine learning and research
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/boutsoniya/Fraud-Review-Queue-Optimizer"><img src="assets/fraud-card.svg" alt="Fraud Review Queue Optimizer — ML and decision science" width="100%" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/boutsoniya/CortexLens"><img src="assets/cortex-card.svg" alt="CortexLens — EEG research" width="100%" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/boutsoniya/TriagePilot-AI"><img src="assets/triage-card.svg" alt="TriagePilot AI — AI engineering" width="100%" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/boutsoniya/AgentOS"><img src="assets/agentos-card.svg" alt="AgentOS — agentic AI and RAG" width="100%" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/boutsoniya/SignalForge"><img src="assets/signalforge-card.svg" alt="SignalForge — AI product and analytics" width="100%" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/boutsoniya/RetailPulse-Analytics"><img src="assets/retailpulse-card.svg" alt="RetailPulse Analytics — SQL, Python and BI" width="100%" /></a>
-    </td>
-  </tr>
-</table>
+| Project | Focus |
+|---|---|
+| [Fraud Review Queue Optimizer](https://github.com/boutsoniya/Fraud-Review-Queue-Optimizer) | Imbalanced fraud classification and capacity-aware review policies using chronological evaluation, LightGBM and cost-sensitive analysis. |
+| [CortexLens](https://github.com/boutsoniya/CortexLens) | Research prototype for EEG-based motor imagery classification, comparing classical ML and deep learning with subject-aware evaluation and explainability. |
 
-## Technical areas
+### AI engineering and agentic systems
 
-<div align="center">
-  <img src="assets/technical-areas.svg" alt="Technical areas: Python, machine learning, data and SQL, LLM applications, APIs and backend, AI product" width="100%" />
-</div>
+| Project | Focus |
+|---|---|
+| [TriagePilot-AI](https://github.com/boutsoniya/TriagePilot-AI) | AI-assisted support workflow with ticket triage, knowledge retrieval, evidence-grounded drafts, policy checks, human review and audit trails. |
+| [AgentOS](https://github.com/boutsoniya/AgentOS) | Multi-agent research workflow for planning, evidence retrieval, analysis, critique, claim verification and citation-backed reports. |
 
-**Tools I work with:** Python, SQL, JavaScript, TypeScript, scikit-learn, pandas, NumPy, LightGBM, PyTorch, LLM APIs, FastAPI, Streamlit, Pydantic, SQLite, PostgreSQL, n8n, GitHub Actions, Docker and Render.
+### Product and analytics
 
-*The technologies and implementation maturity differ by project. Individual repositories document the actual stack, experiments and limitations.*
+| Project | Focus |
+|---|---|
+| [SignalForge](https://github.com/boutsoniya/SignalForge) | Product intelligence prototype that turns customer feedback into evidence-backed opportunities, transparent prioritization and experiment plans. |
+| [RetailPulse Analytics](https://github.com/boutsoniya/RetailPulse-Analytics) | Retail analytics workflow covering data quality, SQL, Python analysis, RFM segmentation and KPI validation. |
 
-## How I approach engineering
+## Technical toolkit
 
-- Define the problem and evaluation criteria before optimizing a solution.
-- Establish meaningful baselines and use appropriate validation splits.
+- **Languages:** Python, SQL, JavaScript, TypeScript
+- **ML and data:** scikit-learn, pandas, NumPy, LightGBM, PyTorch
+- **AI applications:** LLM APIs, RAG, retrieval evaluation, structured outputs
+- **Backend and apps:** FastAPI, Streamlit, REST APIs, Pydantic, SQLite, PostgreSQL
+- **Automation and infrastructure:** n8n, GitHub Actions, Docker, Render, Supabase
+- **Product and analytics:** experimentation, KPI design, prioritization and data storytelling
+
+*Technologies and implementation status vary by project; each repository documents its actual stack and current scope.*
+
+## Engineering principles
+
+- Start with a clearly defined problem and evaluation criteria.
+- Prefer reproducible experiments and meaningful baselines.
 - Make AI outputs traceable to evidence where possible.
 - Keep human review for uncertain or consequential decisions.
 - Document assumptions, limitations and unfinished work honestly.
 
-## Open source & research
+## Open source and learning
 
-I am developing my open-source experience through contributions and practical work in ML, scientific Python and AI evaluation. One contribution track is [AI Benchmarks](https://github.com/boutsoniya/ai-benchmarks). I am also interested in scientific machine learning, reproducible research and reliable agentic systems.
+I’m building experience through open-source contributions and practical work in ML, scientific Python, AI evaluation and agentic systems. I’m particularly interested in projects where careful experimentation and engineering quality matter.
 
 ## Current interests
 
-Applied machine learning · EEG and signal processing · Reliable LLM systems · Agent evaluation · AI product development
+Applied ML · Scientific machine learning · Reliable LLM systems · Agent evaluation · AI product development
 
 ---
 
-<div align="center">
-
-**Open to** AI/ML engineering internships · Research opportunities · Open-source collaboration · AI product internships
-
-</div>
+**Open to:** AI/ML engineering internships, research opportunities, open-source collaboration and AI product internships.
